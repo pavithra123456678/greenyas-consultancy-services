@@ -1,0 +1,21 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Greenyas Consultancy Services",
+  "image": "https://greenyas.com/favicon.ico",
+  "url": "https://greenyas.com",
+  "telephone": "+91 74185 02019",
+  "email": "gcsdigitalads@gmail.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "",
+    "addressLocality": "",
+    "addressRegion": "Tamil Nadu",
+    "postalCode": "",
+    "addressCountry": "IN"
+  },
+  "sameAs": [
+    "https://instagram.com/gcs_ads"
+  ],
+  "description": "Your one-stop solution for digital marketing, real estate promotion, and legal approvals across India."
+}
