@@ -56,7 +56,7 @@ export function WhyChooseUs() {
           </span>
           <h2 className="mt-4 font-heading text-3xl md:text-4xl lg:text-5xl font-extrabold tracking-tight text-primary-foreground text-balance">
             Why Choose{" "}
-             <span className="text-secondary">Greenyas Consultancy Services?</span>
+             <span className="text-secondary">Greenyas Consultancy Services & Solutions?</span>
           </h2>
           <p className="mx-auto mt-4 max-w-2xl text-primary-foreground/70 leading-relaxed">
             We combine industry expertise with innovative solutions to deliver exceptional results

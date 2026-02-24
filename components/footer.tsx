@@ -28,7 +28,7 @@ export function Footer() {
           {/* Column 1 — Brand */}
           <div>
             <h3 className="text-xl font-bold text-white tracking-tight">
-              Greenyas Consultancy Services
+              Greenyas Consultancy Services & Solutions
             </h3>
             <p className="mt-4 text-sm leading-relaxed">
               Strategic digital marketing and real estate compliance solutions under one roof.
@@ -119,7 +119,7 @@ export function Footer() {
       {/* Bottom strip */}
       <div className="border-t border-white/[0.08]">
         <div className="max-w-7xl mx-auto px-6 lg:px-10 py-6 flex flex-col md:flex-row items-center justify-between gap-3 text-xs text-gray-500">
-          <p>&copy; 2026 Greenyas Consultancy Services. All rights reserved.</p>
+          <p>&copy; 2026 Greenyas Consultancy Services & Solutions. All rights reserved.</p>
           <div className="flex gap-4">
             <span className="hover:text-gray-400 transition-colors cursor-pointer">Privacy Policy</span>
             <span className="text-gray-600">|</span>

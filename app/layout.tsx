@@ -15,13 +15,13 @@ const _poppins = Poppins({
 })
 
 export const metadata = {
-  title: "Greenyas Consultancy Services",
-  description: "Your one-stop solution for digital marketing, real estate promotion, and legal approvals across India.",
+  title: "Greenyas Consultancy Services & Solutions",
+  description: "Digital marketing, real estate & legal solutions under one roof.",
   openGraph: {
-    title: "Greenyas Consultancy Services",
-    description: "Your one-stop solution for digital marketing, real estate promotion, and legal approvals across India.",
+    title: "Greenyas Consultancy Services & Solutions",
+    description: "Digital marketing, real estate & legal solutions under one roof.",
     url: "https://greenyas.com",
-    siteName: "Greenyas Consultancy Services",
+    siteName: "Greenyas Consultancy Services & Solutions",
     images: [
       {
         url: "/favicon.ico",

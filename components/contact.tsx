@@ -78,7 +78,7 @@ export function Contact() {
 
   const sendToWhatsApp = () => {
     const message =
-      `*New Consultation Request — Greenyas Consultancy Services*\n\n` +
+      `*New Consultation Request — Greenyas Consultancy Services & Solutions*\n\n` +
       `Name: ${formData.name}\n` +
       `Phone: ${formData.phone}\n` +
       `Email: ${formData.email}\n` +

@@ -1,6 +1,6 @@
-# Greenyas Consultancy Services
+# Greenyas Consultancy Services & Solutions
 
-Official website for Greenyas Consultancy Services – digital marketing, real estate, and legal solutions.
+Official website for Greenyas Consultancy Services & Solutions – digital marketing, real estate, and legal solutions.
 
 ## Features
 - Digital Marketing Services
@@ -32,4 +32,4 @@ Official website for Greenyas Consultancy Services – digital marketing, real e
 - Phone: +91 74185 02019
 
 ---
-© Greenyas Consultancy Services
+© Greenyas Consultancy Services & Solutions

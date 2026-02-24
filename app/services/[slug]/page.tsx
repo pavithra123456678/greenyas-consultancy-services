@@ -24,7 +24,7 @@ export async function generateMetadata({ params }: { params: { slug: string } })
   const { slug } = params
   const service = getServiceBySlug(slug)
   if (!service) {
-    return { title: "Service Not Found | Greenyas Consultancy Services" }
+    return { title: "Service Not Found | Greenyas Consultancy Services & Solutions" }
   }
   return {
     title: service.metaTitle,

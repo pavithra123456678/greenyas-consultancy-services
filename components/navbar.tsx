@@ -26,7 +26,7 @@ export function Navbar() {
         <Link href="/" className="flex-shrink-0">
           <Image
             src="/images/logo.png"
-            alt="Greenyas Consultancy Services"
+            alt="Greenyas Consultancy Services & Solutions"
             width={120}
             height={120}
             className="h-20 w-auto md:h-24 object-contain"

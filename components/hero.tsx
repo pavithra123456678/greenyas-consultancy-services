@@ -12,8 +12,8 @@ export function Hero() {
 
           <div className="relative after:absolute after:-z-10 after:w-[600px] after:h-[600px] after:bg-yellow-500/10 after:blur-3xl after:rounded-full after:top-[-200px] after:left-1/2 after:-translate-x-1/2">
           <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight tracking-tight">
-            Complete Digital & Real Estate <br />
-            <span className="text-yellow-400">Marketing Solutions</span>
+            Comprehensive Digital, Real Estate <br />
+            <span className="text-yellow-400">& Legal Solutions</span>
           </h1>
           </div>
 
